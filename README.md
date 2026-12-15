@@ -16,4 +16,4 @@ It covers:
 Created as part of the NEXLEVR Quest 1 challenge.
 
 **Created by:** Vanshika Sharma
-Created for the NEXLEVR challenge. Thanks to @NEXLEVR for this opportunity!
+Created for the NEXLEVR challenge. Thanks to [@Nexlevr](https://github.com/Nexlevr) for this opportunity!
